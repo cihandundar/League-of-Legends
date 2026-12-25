@@ -61,3 +61,38 @@ faqs.forEach((faq) => {
     faq.classList.toggle("active");
   });
 });
+
+
+// game - mode - navigation
+const gameModes = [
+  {
+    video: "images/summonersriftvideo-1.mp4",
+    title: "THE MOST POPULAR GAME MODE",
+    text: "Clear your lane, dive into epic 5v5 team fights, and destroy the enemy nexus before they destroy yours.",
+  },
+  {
+    video: "images/howlingabyss.mp4",
+    title: "ALL RANDOM, ALL MID",
+    text: "Battle across an icy bridge as your team of random champions charge toward the enemy Nexus in this chaotically fun 5v5 game mode.",
+  },
+  {
+    video: "images/teamfighttactics.mp4",
+    title: "A FREE-FOR-ALL WAR FOR SUPREMACY",
+    text: "Assemble a squad of champions that battle on your behalf. Outlast all seven of your opponents and become the last person standing.",
+  },
+];
+const modeBtns = document.querySelectorAll(".game__navigation__container");
+const modeVideo = document.querySelector(".game__video video");
+const modeTitle = document.querySelector(".game__container__center__text h3");
+const modeText = document.querySelector(".game__container__center__text p");
+
+modeBtns.forEach((btn, i) => {
+  btn.classList.toggle("active", i === 0);
+  btn.addEventListener("click", () => {
+    modeBtns.forEach((other) => other.classList.remove("active"));
+    btn.classList.add("active");
+    modeVideo.src = gameModes[i].video;
+    modeTitle.textContent = gameModes[i].title;
+    modeText.textContent = gameModes[i].text;
+  });
+});

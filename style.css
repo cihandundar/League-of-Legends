@@ -2743,3 +2743,108 @@ li {
     left: 61px;
   }
 }
+
+
+/* FULL SCREEN LAYOUT + RESPONSIVE FIXES
+   "body" prefix raises specificity above the rules and media queries earlier in this file */
+video { display: block; }
+
+/* full screen hero */
+body .hero { z-index: 0; height: calc(100vh - 70px); height: calc(100svh - 70px); min-height: 440px; overflow: hidden; background: #111; }
+body .hero__wrapper .blurred__video .blurred__wrapper,
+body .hero__wrapper .main__video .main__wrapper { position: absolute; inset: 0; }
+body .hero__wrapper .blurred__video .blurred__wrapper video,
+body .hero__wrapper .main__video .main__wrapper video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+body .hero__wrapper .hero__logo { position: absolute; inset: 0; }
+body .hero__wrapper .hero__logo .hero__logo__wrapper { position: static; }
+body .hero__wrapper .hero__logo .hero__logo__wrapper img { width: min(680px, 80vw); height: auto; max-height: none; }
+
+/* full width sections */
+body .main { position: relative; z-index: 0; max-width: none; padding: 0; overflow-x: clip; }
+body .hero__info { padding: 48px clamp(20px, 3vw, 60px) 28px; }
+body .hero__info .hero__info__row .hero__info__wrapper { max-width: none; gap: 24px; }
+body .align__center__image__container { width: 100%; }
+
+/* champion slider */
+body .slider__container { padding-inline: 20px; justify-content: center; }
+body .slider__container .slider__row { width: 100%; max-width: 1500px; justify-content: center; }
+body .slider__container .slider__row .slider__right__wrapper { width: auto; justify-content: center; }
+
+/* costume */
+body .costume__info__main .costume__info__container { background-size: cover; }
+body .costume__info__main .costume__info__container .costume__info__center { max-width: 1700px; margin: 0 auto; }
+body .costume__info__main .costume__info__container .costume__info__center .costume__image { left: 0; }
+body .costume__info__main .costume__info__container .costume__info__center .costume__image .costume__image__border { left: 50%; top: 50%; width: min(480px, 52vw); height: min(480px, 52vw); transform: translate(-50%, -50%) rotate(45deg); }
+
+/* game modes: ring, spinner and video share one size */
+body .game__container { --ring: min(600px, 86vw); background-position: center; }
+body .game__container::before { top: 0; pointer-events: none; }
+body .game__container .game__row { max-width: 1700px; margin: 0 auto; padding: 60px clamp(20px, 3vw, 60px); gap: 24px; position: relative; }
+body .game__container__center .game__container__circle { padding: 0; }
+body .game__container__center .game__container__circle img { display: block; width: var(--ring); height: var(--ring); }
+body .game__container__center .game__container__circle .game__container__video__wrapper .game__video { top: calc(var(--ring) * .11); left: 50%; width: calc(var(--ring) * .78); height: calc(var(--ring) * .78); transform: translateX(-50%); }
+body .game__container__center .game__container__circle .game__container__video__wrapper .game__video video { width: 100%; height: 100%; max-height: none; object-fit: cover; }
+body .game__container__center .game__container__circle .game__container__video__wrapper .game__video .video__spinner { z-index: 1; inset: 0; height: 100%; }
+body .game__container__center .game__container__circle .game__container__center__text { max-width: 620px; min-height: 90px; padding-top: 18px; }
+body .game__container__navitagion .game__navigation__container { padding: 0; opacity: .55; transition: opacity .3s ease; }
+body .game__container__navitagion .game__navigation__container:hover,
+body .game__container__navitagion .game__navigation__container.active { opacity: 1; }
+body .game__container__navitagion .game__navigation__container.active img { outline: 2px solid var(--get-button); }
+
+/* start your legend */
+body .bottom__info__container { max-width: 1700px; margin: 0 auto; justify-content: space-around; gap: 24px; }
+body .bottom__text__container { padding: 0 24px; }
+
+/* footer */
+body .footer__info__container { padding-inline: 20px; }
+body .footer__video__wrapper { width: 100%; }
+body .footer__video__wrapper video { height: 100vh; object-fit: cover; }
+body .footer__section__1 { margin-top: 0; }
+
+@media screen and (max-width: 1376px) {
+  body .nav__menu { visibility: hidden; transition: right .3s ease, visibility .3s; }
+  body .nav__menu.active { visibility: visible; }
+}
+@media screen and (max-width: 1243px) {
+  body .hero__info .hero__info__row .hero__info__wrapper { gap: 0; }
+  body .hero__info .hero__info__row .hero__info__wrapper .hero__info__border { flex: none; margin: 10px 12px 10px 0; }
+  body .hero__info .hero__info__row .hero__info__wrapper .hero__info__border .hero__info__col { width: min(400px, 74vw); }
+  body .slider__left__wrapper { width: 100%; align-items: center; }
+  body .slider__left__wrapper .slider__video__section { transform: none; justify-content: center; margin-top: 80px; }
+  body .slider__left__wrapper .slider__video.active { display: block; }
+  body .slider__left__wrapper .slider__video__section .slider__video__wrapper video { width: 100%; max-width: 640px; height: auto; margin: 0 auto; }
+  body .slider__container .slider__row .slider__right__wrapper { padding: 0; margin-top: 30px; }
+}
+@media screen and (max-width: 1116px) {
+  body .game__container .game__row .game__navigaion__wrapper { max-width: none; overflow: visible; justify-content: center; gap: 16px; }
+  body .game__container__navitagion .game__navigation__container:nth-child(n) { margin: 0; justify-content: flex-start; flex: 1; }
+  body .game__container__navitagion .game__navigation__container:nth-child(n) p { display: flex; align-items: center; padding: 0; height: 44px; }
+}
+@media screen and (max-width: 965px) {
+  body .costume__info__main .costume__info__container .costume__info__center { padding: 30px 20px 60px; }
+  body .costume__info__main .costume__info__container .costume__info__center .costume__text { transform: none; padding-top: 20px; }
+  body .footer__video__wrapper video { height: 60vh; }
+}
+@media screen and (max-width: 720px) {
+  body .slider__left__wrapper .slider__navigation__col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; max-width: 480px; overflow: visible; }
+  body .slider__left__wrapper .slider__navigation__col .slider__navigation { display: block; }
+  body .slider__left__wrapper .slider__navigation__col .slider__navigation::after,
+  body .navigation__circle { display: none; }
+  body .slider__left__wrapper .slider__navigation__col .slider__navigation .navigation__col { margin: 0; padding: 10px 0; }
+  body .slider__left__wrapper .slider__video__section { margin-top: 20px; }
+  body .slider__container .slider__row .slider__right__wrapper,
+  body .slider__container .slider__row .slider__right__wrapper .slider__right__col { width: 100%; justify-content: center; }
+  body .slider__container .slider__row .slider__right__wrapper .slider__right__col .slider__right__image { width: min(100%, 420px); max-width: none; max-height: none; aspect-ratio: 1; padding: 0; }
+  body .slider__container .slider__row .slider__right__wrapper .slider__right__col .slider__right__image img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+  body .slider__container .slider__row .slider__right__wrapper .slider__right__col .slider__right__image .slider__image__name { position: absolute; left: 0; right: 0; bottom: 14px; }
+  body .footer__info__container .footer__info__row .footer__info__wrapper .footer__info__col__border { margin-inline: 0; }
+  body .footer__info__container .footer__info__row .footer__info__wrapper .footer__info__col__border .footer__info__col { width: min(310px, 78vw); }
+  body .footer__section__1 { padding-inline: 20px; }
+}
+
+/* banner text must not be cropped at rest; cards keep an even gap at every width */
+body .align__center__image .align__image img { transform: scale(1); }
+body .align__center__image .align__image:hover img { transform: scale(1.05); }
+body .footer__info__container .footer__info__row .footer__info__wrapper { gap: 24px; }
+body .footer__info__container .footer__info__row .footer__info__wrapper .footer__info__col__border:nth-child(n) { margin: 0; }
+body .footer__video__container { background: rgb(6, 28, 37); margin-bottom: -1px; }
