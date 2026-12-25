@@ -1,3 +1,12 @@
+// mega - menu
+const navLogo = document.querySelector(".nav__logo__container");
+const megaMenu = document.querySelector(".nav__mega__container");
+
+navLogo.addEventListener("click", () => {
+  navLogo.classList.toggle("active");
+  megaMenu.classList.toggle("active");
+});
+
 // hero  - slider - navigation
 
 const btns = document.querySelectorAll(".navigation__col");
@@ -28,20 +37,27 @@ btns.forEach((btn, i) => {
   });
 });
 
-// mobil menü
-const menuBtn = document.querySelector(".k-menu-btn");
-const kNav = document.querySelector(".k-nav");
+// media - hamburger - menu
+const hamburger = document.querySelector(".hamburger");
+const navMenu = document.querySelector(".nav__menu");
 
-const setMenu = (open) => {
-  kNav.classList.toggle("open", open);
-  menuBtn.setAttribute("aria-expanded", String(open));
-  menuBtn.textContent = open ? "Kapat" : "Menü";
-};
-
-menuBtn.addEventListener("click", () => {
-  setMenu(!kNav.classList.contains("open"));
+hamburger.addEventListener("click", () => {
+  hamburger.classList.toggle("active");
+  navMenu.classList.toggle("active");
 });
 
-kNav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => setMenu(false));
+document.querySelectorAll(".nav-item").forEach((n) => {
+  n.addEventListener("click", () => {
+    hamburger.classList.remove("active");
+    navMenu.classList.remove("active");
+  });
+});
+
+// mega - menu - media - accordion
+const faqs = document.querySelectorAll(".faq");
+
+faqs.forEach((faq) => {
+  faq.addEventListener("click", () => {
+    faq.classList.toggle("active");
+  });
 });
