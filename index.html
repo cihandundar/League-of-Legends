@@ -1,277 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Külhan: iki ocak, tek şehir. Dörde dört takım oyunu.">
+    <title>Külhan | Ateşi sen taşı</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23173a9c'/%3E%3Cpath d='M16 4c1 7 8 9 8 16a8 8 0 0 1-16 0c0-4 3-5 3-9 3 1 4 3 4 5 2-3 2-7 1-12z' fill='%23f04a32'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+    <!-- style.css rol sekmelerini, kulhan.css sayfanın geri kalanını biçimlendirir -->
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="images/lol-logo-1.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-    <title>League of Legends</title>
+    <link rel="stylesheet" href="kulhan.css">
 </head>
 <body>
-<!-- header - start -->
-<div class="header">
-    <div class="header__row">
-        <div class="header__nav">
-            <div class="nav__left__col">
-                <div class="nav__logo">
-                    <div class="nav__logo__container">
-                        <img src="images/nav-logo.svg" alt="">
-                        <i class="fa-solid fa-caret-down"></i>
-                    </div>
-                    <div class="nav__mega__container">
-                        <div class="mega_menu">
-                            <div class="mega_menu_left_col">
-                                <div class="left_col_wrapper">
-                                    <div class="left_col_list">
-                                        <div class="faq">
-                                            <h2>GAMES</h2>
-                                            <ul class="answer">
-                                                <li>LEAGUE OF LEGENDS</li>
-                                                <li>VALORANT</li>
-                                                <li>TEAMFIGHT TACTICS</li>
-                                                <li>LEGENDS OF RUNETERRA</li>
-                                                <li>LOL: WILD RIFT</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="left_col_list">
-                                        <div class="faq">
-                                            <h2>FORGE</h2>
-                                            <ul class="answer">
-                                                <li>HEXTECH MAYHEM</li>
-                                                <li>RUINED KING</li>
-                                                <li>CONV/RGENCE</li>
-                                                <li>SONG OF NUNU</li>
-                                                <li>RIOT FORGE GAMES</li>
-                                            </ul>
-                                        </div>
-                                        <div class="faq">
-                                            <h2>ESPORTS</h2>
-                                            <ul class="answer">
-                                                <li>LOL ESPORTS</li>
-                                                <li>VALORANT ESPORTS</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="left_col_list">
-                                        <div class="faq">
-                                            <h2>ENTERTAINMENT</h2>
-                                            <ul class="answer">
-                                                <li>ARCANE</li>
-                                                <li>UNIVERSE</li>
-                                                <li>RIOT GAMES MUSIC</li>
-                                            </ul>
-                                        </div>
-                                        <div class="faq">
-                                            <h2>BUSINESS</h2>
-                                            <ul class="answer">
-                                                <li>RIOT GAMES</li>
-                                                <li>RIOT MERCH</li>
-                                                <li>RIOT MOBILE</li>
-                                                <li>RIOT SUPPORT</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="mega_menu_right_col">
-                                <div class="right_col_wrapper">
-                                    <div class="right_col_container" style="margin-right: 10px;">
-                                        <img src="images/mega-drop-1.jpeg" alt="">
-                                        <p>Fade, VALORANT’s new Turkish Initiator Agent, is here to <br> hunt you down. Go ahead, try to hide.</p>
-                                    </div>
-                                    <div class="right_col_container">
-                                        <img src="images/mega-drop-2.jpeg" alt="">
-                                        <p>Neon Nights brings the latest and greatest in teamfighting <br> technology.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <nav class="nav">
-                    <ul class="nav_list">
-                        <li class="nav_item"><a href="">GAME</a></li>
-                        <li class="nav_item"><a href="">CHAMPIONS</a></li>
-                        <li class="nav_item"><a href="">NEWS</a></li>
-                        <li class="nav_item"><a href="">PATCH NOTES</a></li>
-                        <li class="nav_item"><a href="">DISCOVER</a></li>
-                        <li class="nav_item"><a href="">ESPORTS</a></li>
-                        <li class="nav_item"><a href="">UNIVERSE</a></li>
-                        <li class="nav_item"><a href="">SHOP</a></li>
-                        <li class="nav_item"><a href="">MORE</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <div class="nav__right__col">
-                <div class="button__wrapper">
-                    <i class="fa-solid fa-globe"></i>
-                    <div class="sign-in-btn">
-                        <a href="#">SIGN IN</a>
-                    </div>
-                    <div class="play-btn">
-                        <a href="#">PLAY NOW</a>
-                    </div>
-                </div>
-            </div>
-            <div class="nav__menu active">
-                <div class="nav__menu__logo">
-                    <img src="images/logo.png" alt="" height="50px">
-                </div>
-                <ul class="nav-list">
-                    <li class="nav-item"><a href="">GAME</a></li>
-                    <li class="nav-item"><a href="">CHAMPIONS</a></li>
-                    <li class="nav-item"><a href="">NEWS</a></li>
-                    <li class="nav-item"><a href="">PATCH NOTES</a></li>
-                    <li class="nav-item"><a href="">DISCOVER</a></li>
-                    <li class="nav-item"><a href="">ESPORTS</a></li>
-                    <li class="nav-item"><a href="">UNIVERSE</a></li>
-                    <li class="nav-item"><a href="">SHOP</a></li>
-                    <li class="nav-item"><a href="">MORE</a></li>
-                </ul>
-                <div class="button__nav__menu">
-                    <div class="sign-in-btn">
-                        <a href="#">SIGN IN</a>
-                    </div>
-                    <div class="play-btn">
-                        <a href="#">PLAY NOW</a>
-                    </div>
-                </div>
-            </div>
-            <div class="hamburger active">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+<a class="k-skip" href="#icerik">İçeriğe geç</a>
+
+<header class="k-header">
+    <a class="k-brand" href="#ust">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1 8 10 10 10 18a10 10 0 0 1-20 0c0-5 4-6 4-11 3 1 5 4 5 6 2-3 2-8 1-13z"/></svg>
+        Külhan
+    </a>
+    <button class="k-menu-btn" type="button" aria-expanded="false" aria-controls="k-nav">Menü</button>
+    <nav class="k-nav" id="k-nav" aria-label="Ana menü">
+        <a href="#haberler">Haberler</a>
+        <a href="#roller">Roller</a>
+        <a href="#modlar">Modlar</a>
+        <a href="#mac">Maç akışı</a>
+        <a class="k-nav-cta" href="#basla">Oyuna başla</a>
+    </nav>
+</header>
+
+<main id="icerik">
+<section class="k-hero" id="ust">
+    <svg class="k-scene" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <defs>
+            <pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse">
+                <path d="M30 4 37 23 56 30 37 37 30 56 23 37 4 30 23 23Z" fill="none" stroke="#6f8df0" stroke-width="1.5"/>
+                <circle cx="0" cy="0" r="5" fill="#6f8df0"/><circle cx="60" cy="0" r="5" fill="#6f8df0"/>
+                <circle cx="0" cy="60" r="5" fill="#6f8df0"/><circle cx="60" cy="60" r="5" fill="#6f8df0"/>
+            </pattern>
+        </defs>
+        <rect width="1440" height="760" fill="#173a9c"/>
+        <rect width="1440" height="760" fill="url(#tile)" opacity=".2"/>
+        <circle cx="1080" cy="300" r="235" fill="#f6c667"/>
+        <g fill="#2f59c9">
+            <path d="M560 760V560a95 95 0 0 1 190 0v200zM735 760V500a120 120 0 0 1 240 0v260zM1210 760V520a115 115 0 0 1 230 0v240z"/>
+            <path d="M650 465V410h10v55zM850 380v-60h10v60zM1320 405v-60h10v60z"/>
+        </g>
+        <g fill="#0d2468">
+            <path d="M800 760V470a280 230 0 0 1 560 0v290z"/>
+            <path d="M890 330V150h54v140zM1225 300V95h60v240z"/>
+            <path d="M880 138h74v22h-74zM1213 80h84v24h-84z"/>
+            <path d="M0 760v-60h1440v60z"/>
+        </g>
+        <g class="k-smoke" fill="#f4f1e8">
+            <circle cx="917" cy="105" r="20"/><circle cx="940" cy="66" r="29"/><circle cx="980" cy="22" r="38"/>
+            <circle cx="1255" cy="48" r="22"/><circle cx="1285" cy="8" r="32"/>
+        </g>
+        <g fill="#f6c667">
+            <circle cx="930" cy="430" r="14"/><circle cx="1005" cy="365" r="14"/><circle cx="1080" cy="340" r="14"/><circle cx="1155" cy="365" r="14"/><circle cx="1230" cy="430" r="14"/>
+        </g>
+        <path d="M940 700V570a140 140 0 0 1 280 0v130z" fill="#f4f1e8"/>
+        <path d="M968 700V572a112 112 0 0 1 224 0v128z" fill="#7d1a17"/>
+        <g class="k-fire">
+            <path d="M1080 480c8 62 82 92 82 158 0 40-34 62-82 62s-82-22-82-62c0-44 34-54 36-96 24 12 34 32 34 50 18-30 20-66 12-112z" fill="#f04a32"/>
+            <path d="M1084 575c4 34 38 46 38 82 0 27-18 43-42 43s-42-16-42-43c0-24 20-30 22-52 12 8 16 18 16 27 8-16 11-34 8-57z" fill="#f6c667"/>
+        </g>
+        <g fill="#f4f1e8">
+            <circle cx="845" cy="628" r="17"/><path d="M820 700c0-34 8-50 25-50s25 16 25 50z"/>
+            <circle cx="1300" cy="620" r="17"/><path d="M1275 700c0-36 8-56 25-56s25 20 25 56z"/>
+        </g>
+        <path d="M868 662l60-26M1278 660l-46-34" stroke="#f04a32" stroke-width="8" stroke-linecap="round"/>
+    </svg>
+    <div class="k-hero-copy">
+        <h1>Ateşi sen taşı.</h1>
+        <p>İki ekip, donmuş bir şehir ve tek bir köz. Közü ocağına götür, sabaha kadar söndürme.</p>
+        <div class="k-actions">
+            <a class="k-btn" href="#basla">Oyuna başla</a>
+            <a class="k-link" href="#mac">Maç nasıl işliyor?</a>
         </div>
     </div>
-</div>
-<!-- header - end -->
+</section>
 
-<!-- hero - video - start -->
-
-<div class="hero">
-    <div class="hero__row">
-        <div class="hero__wrapper">
-            <div class="blurred__video">
-                <div class="blurred__wrapper">
-                    <video autoplay loop muted src="images/hero-blurred-7572101a2ce5e003b66483b7fe5c5d36.webm"></video>
-                </div>
-            </div>
-            <div class="main__video">
-                <div class="main__wrapper">
-                    <video autoplay loop muted src="images/hero-0632cbf2872c5cc0dffa93d2ae8a29e8.webm"></video>
-                </div>
-            </div>
-            <div class="hero__logo">
-                <div class="hero__logo__wrapper">
-                    <img src="images/logo.png" alt="">
-                    <span class="button_border"><a class="hero_btn" href="#">PLAY FOR FREE</a></span>
-                </div>
-            </div>
-        </div>
+<section class="k-wrap k-news" id="haberler">
+    <h2>Mahalleden haberler</h2>
+    <div class="k-news-grid">
+        <article class="k-lead">
+            <svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="640" height="300" fill="#f04a32"/>
+                <circle cx="470" cy="130" r="82" fill="#f6c667"/>
+                <path d="M0 300V215l90-60 95 60 80-90 110 90 95-50 170 90v45z" fill="#7d1a17"/>
+                <path d="M0 252h640v48H0z" fill="#f4f1e8"/>
+                <path d="M120 252v-60a40 40 0 0 1 80 0v60zM300 252v-40a30 30 0 0 1 60 0v40z" fill="#173a9c"/>
+            </svg>
+            <h3>Yeni harita: Çatı Arası</h3>
+            <p>Sokaklar kar altında, yol damlardan geçiyor. Rüzgâr yön değiştirdikçe közün ömrü de değişiyor.</p>
+        </article>
+        <ul class="k-briefs">
+            <li><h3>Köz artık daha yavaş soğuyor</h3><p>Taşıyıcılar ilk on saniyede ısı kaybetmiyor.</p></li>
+            <li><h3>Ekip sohbetine hızlı işaretler geldi</h3><p>Tek tuşla “geliyorum”, “bekle” ve “közü bırak”.</p></li>
+            <li><h3>Geliştirici notu: neden dört kişi?</h3><p>Beşinci oyuncuyu çıkarınca sokaklar nefes aldı.</p></li>
+        </ul>
     </div>
-</div>
+</section>
 
-<!-- hero - video - end -->
-
-<div class="main">
-
-    <!--  hero - info - start -->
-<div class="hero__info">
-    <div class="hero__info__container">
-        <div class="hero__info__row">
-            <div class="hero__info__wrapper">
-                <div class="hero__text">
-                    <i class="fa-solid fa-arrow-up-long"></i>
-                    <h3>FEATURED NEWS</h3>
-                </div>
-                <div class="hero__info__border">
-                    <span class="border"></span>
-                    <div class="hero__info__col">
-                        <div class="hero__info__image">
-                            <img src="images/box-1.jpg" alt="">
-                        </div>
-                        <div class="info__col__text">
-                            <span>GAME UPTADES</span>
-                            <h3>Challenges Walkthrough</h3>
-                            <p>Build your League legacy by</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero__info__border">
-                    <span class="border"></span>
-                    <div class="hero__info__col">
-                        <div class="hero__info__image">
-                            <img src="images/box-2.jpg" alt="">
-                        </div>
-                        <div class="info__col__text">
-                            <span>MEDIA</span>
-                            <h3>Almost Home</h3>
-                            <p>Five unlikely friends band together to discover that</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero__info__border">
-                    <span class="border"></span>
-                    <div class="hero__info__col">
-                        <div class="hero__info__image">
-                            <img src="images/box-3.jpg" alt="">
-                        </div>
-                        <div class="info__col__text">
-                            <span>DEV</span>
-                            <h3>Quick Gameplay Thoughts: 5/6</h3>
-                            <p>A look into what you can</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="hero__info__btn">
-                <a href="#">VIEW ALL</a>
-                <i class="fa-solid fa-arrow-right-long"></i>
-            </div>
-        </div>
+<section class="k-roles" id="roller">
+    <div class="k-wrap k-roles-head">
+        <h2>Rolünü seç</h2>
+        <p>Önden dalan da lazım, arkayı kollayan da. Bir role dokun, nasıl oynandığını izle.</p>
     </div>
-</div>
-
-<!--  hero - info - end -->
-
-<!-- align - center - image - start -->
-
-<div class="align__center__image">
-    <div class="align__center__image__container">
-            <div class="align__image">
-                <img src="images/align-center-image.jpg" alt="">
-        </div>
-    </div>
-</div>
-
-<!-- align - center - image - end -->
-
-
-
-<!-- slider - title - start -->
-
-<div class="slider__title">
-    <div class="slider__title__row">
-        <div class="slider__heading">
-            <h3>CHOOSE YOUR</h3>
-            <h2>CHAMPION</h2>
-        </div>
-        <div class="slider__title__text">
-            <p>Whether you like to dive straight into the fray, support your teammates, or <br> something in between, there’s a spot for you on the Rift.</p>
-        </div>
-        <div class="slider__title__button">
-            <a class="discover-btn" href="#">DISCOVER MORE CHAMPIONS</a>
-            <a class="play-n-btn" href="#">PLAY NOW</a>
-        </div>
-    </div>
-</div>
-
-<!-- slider - title - end -->
-
+    <div class="main">
 <!-- slider - container - start -->
 
 <div class="slider__container">
@@ -449,279 +286,60 @@
 </div>
 
 <!-- slider - container - end -->
+    </div>
+</section>
 
-
-
-<!-- costume - info - start -->
-
-<div class="costume__info__main">
-    <div class="costume__info__container">
-        <div class="costume__info__row">
-            <div class="costume__info__center">
-                <div class="costume__image">
-                    <span class="costume__image__border"></span>
-                    <span class="costume_image__border">
-                        <img src="images/assassin-two.png" alt="">
-                    </span>
-                </div>
-                <div class="costume__text">
-                    <div class="costume__heading">
-                        <h3>SLAY WITH</h3>
-                        <h2>STYLE</h2>
-                    </div>
-                    <p>Make it personal by changing up the look of your <br> favorite champions with skins.</p>
-                    <a href="#">PLAY NOW</a>
-                </div>
-            </div>
-            <div class="bubbles">
-                <img src="images/purple-sparkles.png" alt="">
-                <img src="images/purple-sparkles.png" alt="">
-                <img src="images/purple-sparkles.png" alt="">
-                <img src="images/purple-sparkles.png" alt="">
-                <img src="images/purple-sparkles.png" alt="">
-                <img src="images/purple-sparkles.png" alt="">
-                <img src="images/purple-sparkles.png" alt="">
-            </div>
+<section class="k-modes" id="modlar">
+    <div class="k-wrap">
+        <h2>Üç gece, üç kural</h2>
+        <div class="k-mode-grid">
+            <article class="k-mode k-mode-main">
+                <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M10 110V60a35 35 0 0 1 70 0v50zM120 110V60a35 35 0 0 1 70 0v50z" fill="#f4f1e8"/><path d="M85 80h30" stroke="#f6c667" stroke-width="5" stroke-dasharray="6 6"/><circle cx="100" cy="80" r="11" fill="#f04a32"/></svg>
+                <h3>Uzun Gece</h3>
+                <p>Asıl mod. Ortadaki közü kap, kendi ocağına taşı, rakibinkini soğut.</p>
+                <span>4’e 4, yaklaşık 20 dakika</span>
+            </article>
+            <article class="k-mode">
+                <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M20 100 60 60h80l40 40z" fill="#173a9c"/><path d="M100 14c3 20 20 24 20 40a20 20 0 0 1-40 0c0-12 10-14 10-24 6 3 8 8 8 12 4-8 4-18 2-28z" fill="#f04a32"/></svg>
+                <h3>Kıvılcım</h3>
+                <p>Tek ocak, herkes aynı kapıda. Kısa ve gürültülü.</p>
+                <span>2’ye 2, 6 dakika</span>
+            </article>
+            <article class="k-mode">
+                <svg viewBox="0 0 200 120" aria-hidden="true"><g fill="#173a9c"><circle cx="40" cy="80" r="18"/><circle cx="100" cy="80" r="18"/><circle cx="160" cy="80" r="18"/></g><path d="M40 40h120" stroke="#f04a32" stroke-width="8" stroke-linecap="round"/></svg>
+                <h3>İmece</h3>
+                <p>Rakip yok, fırtına var. Ocağı birlikte ayakta tut.</p>
+                <span>1-4 oyuncu, süresiz</span>
+            </article>
         </div>
     </div>
-</div>
+</section>
 
-<!-- costume - info - end -->
+<section class="k-wrap k-match" id="mac">
+    <h2>Bir maç nasıl geçer?</h2>
+    <ol>
+        <li><h3>Közü bul</h3><p>Gece başlarken köz şehrin ortasına düşer. Dumanı herkes görür.</p></li>
+        <li><h3>Yolu aç</h3><p>Köz taşıyan dövüşemez. Ekibin kapıları tutar, sen koşarsın.</p></li>
+        <li><h3>Ocağı besle</h3><p>Her köz ocağı büyütür. Gün doğarken ateşi yüksek olan kazanır.</p></li>
+    </ol>
+</section>
 
-<!-- game - mood - start -->
-
-<div class="game__container">
-    <div class="game__row">
-        <div class="game__left__col">
-            <div class="game__left__col__title">
-                <div class="game__title__heading">
-                    <h3>MULTIPLE WAYS TO</h3>
-                    <h2>PLAY</h2>
-                </div>
-                <a href="#">PLAY NOW</a>
-            </div>
-        </div>
-        <div class="game__container__center">
-            <div class="game__container__center__wrapper">
-                <div class="game__container__circle">
-                    <img src="images/dashed-circle-white.png" alt="">
-                    <div class="game__container__video__wrapper">
-                        <div class="game__video__main">
-                            <div class="game__video">
-                                <span class="video__spinner"></span>
-                                <video autoplay muted loop src="images/summonersriftvideo-1.mp4"></video>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="game__container__center__text">
-                        <h3>THE MOST POPULAR GAME MODE</h3>
-                        <p>Clear your lane, dive into epic 5v5 team fights, and destroy the enemy nexus before <br> they destroy yours.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="game__container__navitagion">
-            <div class="game__navigaion__wrapper">
-                <div class="game__navigation__container">
-                    <p>SUMMONER'S <br> RIFT</p>
-                    <div class="game__navigation__image">
-                        <img src="images/summonersrift.jpg" alt="">
-                    </div>
-                </div>
-                <div class="game__navigation__container">
-                    <p>ARAM</p>
-                    <div class="game__navigation__image">
-                        <img src="images/aram-1.jpg" alt="">
-                    </div>
-                </div>
-                <div class="game__navigation__container">
-                    <p>TEAMFIGHT <br> TACTICS</p>
-                    <div class="game__navigation__image">
-                        <img src="images/teamfighttactics.jpg" alt="">
-                    </div>
-                </div>
-            </div>
-        </div>
+<section class="k-final" id="basla">
+    <div class="k-wrap">
+        <h2>Ocak soğumadan gel.</h2>
+        <p>Bu sayfa bir ön yüz çalışmasıdır; Külhan kurgusal bir oyundur, indirme dosyası yoktur.</p>
+        <a class="k-btn" href="#roller">Rollere göz at</a>
     </div>
-</div>
+</section>
+</main>
 
-<!-- game - mood - end -->
-
-<!-- bottom - info - start -->
-
-<div class="bottom__info">
-    <div class="bottom__info__container">
-        <div class="bottom__image__wrapper">
-            <div class="bottom__info__image">
-                <img src="images/lol-map.png" alt="">
-            </div>
-        </div>
-        <div class="bottom__text__container">
-            <div class="bottom__text__wrapper">
-                <div class="bottom__text__heading">
-                    <h3>START YOUR</h3>
-                    <h2>LEGEND</h2>
-                </div>
-                <p>New to League? Get a rundown on the basics for the most popular game mode.</p>
-                <div class="bottom__text__button">
-                    <a href="#">GET STARTED</a>
-                    <a href="#">PLAY FOR FREE</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-<!-- bottom - info - end -->
-
-<!-- footer - info - start -->
-
-<div class="footer__info__container">
-    <div class="footer__info__row">
-        <div class="footer__info__title">
-            <h3>MORE TO</h3>
-            <h2>DISCOVER</h2>
-        </div>
-        <div class="footer__info__wrapper">
-            <div class="footer__info__col__border">
-                <span class="border"></span>
-                <div class="footer__info__col">
-                    <div class="footer__info__col__image">
-                        <img src="images/footer-image-1.jpg" alt="">
-                    </div>
-                    <div class="footer__info__col__heading">
-                        <h2>SUPPORT YOUR FAVORITE TEAMS WITH IN-GAME CONTENT!</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="footer__info__col__border">
-                <span class="border"></span>
-                <div class="footer__info__col">
-                    <div class="footer__info__col__image">
-                        <img src="images/footer-box.jpg" alt="">
-                    </div>
-                    <div class="footer__info__col__heading">
-                        <h2>RENATA GLASC ON UNIVERSE</h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- footer - info - end -->
-
-<!-- main - div - end -->
-</div>
-
-
-<!-- footer - video - start -->
-
-<div class="footer__video__container">
-    <div class="footer__video__row">
-        <div class="footer__video__wrapper">
-            <video autoplay loop muted src="images/footer-video.mp4"></video>
-        </div>
-        <div class="footer_border"><a href="#">PLAY FOR FREE</a></div>
-    </div>
-</div>
-
-<!-- footer - video - end -->
-
-<!-- footer - start -->
-
-<footer class="footer__section__1">
-    <div class="footer__section__1__row">
-        <div class="footer__section__1__heading">
-            <h3>TAKE LEAGUE WITH YOU</h3>
-        </div>
-        <div class="footer__section__1__text">
-            <p>Download the League app to stay connected to friends and the latest game and esports news.</p>
-        </div>
-        <div class="footer__section__1__image">
-            <a href="#"><img src="images/app-logo.png" alt=""></a>
-            <a href="#"><img src="images/play-sstore-logo.png" alt=""></a>
-        </div>
+<footer class="k-footer">
+    <div class="k-wrap">
+        <strong>Külhan</strong>
+        <nav aria-label="Alt menü"><a href="#haberler">Haberler</a><a href="#roller">Roller</a><a href="#modlar">Modlar</a><a href="#ust">Başa dön</a></nav>
     </div>
 </footer>
-
-<footer class="footer__section__2">
-    <div class="footer__section__2__row">
-            <ul>
-                <li><a href="">about legaue of legends</a></li>
-                <li><a href="">help us improve</a></li>
-                <li><a href="">server status</a></li>
-                <li><a href="">support</a></li>
-                <li><a href="">esports pro site</a></li>
-                <li><a href="">Download riot mobile companion app</a></li>
-            </ul>
-    </div>
-</footer>
-
-<footer class="footer__section__3">
-    <div class="footer__section__3__row">
-            <div class="footer__section__3__social__icon">
-                <i class="fa-brands fa-youtube"></i>
-                <i class="fa-brands fa-twitter"></i>
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-reddit"></i>
-            </div>
-            <div class="footer__section__3__logo">
-                <img src="images/nav-logo.svg" alt="">
-            </div>
-            <div class="footer__section__3__text">
-                <p>™ & © 2022 Riot Games, Inc.  League of Legends and all related logos, characters, names and distinctive <br> 
-                likenesses thereof are exclusive property of Riot Games, Inc.  All Rights Reserved.
-                </p>
-            </div>
-            <div class="footer__section__3__link">
-                <ul>
-                    <li><a href="">privacy notice</a></li>
-                    <li><a href="">term of service</a></li>
-                    <li><a href="">cookie preferences</a></li>
-                </ul>
-            </div>
-            <div class="footer__section__3__container">
-                <div class="footer__section__3__image">
-                    <img src="images/footer-img.png" alt="">
-                </div>
-                <div class="footer__section__3__container__text">
-                    <p>Blood <br>
-                    Fantasy Violence </br>
-                    Mild Suggestive Themes <br>
-                    Use of Alcohol and Tobacco <br>
-                    Online Interactions Not Rated by the ESRB</p>
-                </div>
-            </div>
-    </div>
-</footer>
-
-
-<!-- footer - end -->
-
-
 
 <script src="script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-<!-- ALL RANDOM, ALL MID
-
-Battle across an icy bridge as your team of random champions charge toward the
-enemy Nexus in this chaotically fun 5v5 game mode.
-
-A FREE-FOR-ALL WAR FOR SUPREMACY
-
-Assemble a squad of champions that battle on your behalf. Outlast all seven of your
-opponents and become the last person standing. -->
-
-
-
